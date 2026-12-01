@@ -23,9 +23,10 @@ Prof. Daniel Faustino Lacerda de Souza · danielfaustino@ci.ufpb.br
 | [`08-grafo-lista-adjacencia`](08-grafo-lista-adjacencia) | 12 | Grafo por lista de adjacência em vetores (linhas de `grau_max` posições, grafo ou dígrafo, com ou sem pesos) | disponível |
 | [`09-grafo-buscas`](09-grafo-buscas) | 13 | Busca em profundidade (recursiva e com pilha explícita) e busca em largura com `dist` e `ant` | disponível |
 | [`10-arvore-binaria`](10-arvore-binaria) | 15 | Árvore binária encadeada: criação de nós, percursos pré, em e pós-ordem, contagem, altura e liberação | disponível |
+| [`11-arvore-binaria-busca`](11-arvore-binaria-busca) | 16 | Árvore binária de busca: busca iterativa e recursiva, mínimo e máximo, inserção, remoção nos três casos e árvore degenerada | disponível |
 
-As demais estruturas do semestre (caminhos mínimos, árvore binária de busca,
-árvores balanceadas e heaps) serão publicadas conforme as aulas forem ministradas.
+As demais estruturas do semestre (caminhos mínimos, árvores balanceadas e heaps)
+serão publicadas conforme as aulas forem ministradas.
 
 ## Como compilar e executar
 
